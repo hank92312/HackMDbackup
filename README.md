@@ -23,8 +23,9 @@
 * **🛡️ 防呆機制**：自動補齊 `/download` API 路徑、過濾檔名非法字元、加入禮貌性延遲避免造成伺服器負擔。
 * **🛑 可中斷 (Graceful Exit)**：支援 `Ctrl + C` 隨時安全終止，結束後輸出成功／失敗統計報告。
 
-<!-- 下載器執行畫面：補一張下載器的截圖後，將檔案放到 docs/downloader_demo.png 並取消下一行註解 -->
-<!-- ![下載器執行畫面](docs/downloader_demo.png) -->
+> 下載器執行畫面：
+
+![下載器執行畫面](docs/downloader_demo.png)
 
 ### 🔼 Uploader — 批次上傳與同步
 * **📁 一鍵批次上傳**：自動掃描資料夾內所有 `.md` 檔並上傳至你的個人 HackMD 帳號。
@@ -96,7 +97,8 @@ python uploader/hackmd_uploader.py
 ├── uploader/
 │   └── hackmd_uploader.py     # 批次上傳與同步工具
 ├── docs/
-│   └── uploader_demo.png      # 上傳器執行畫面（下載器截圖可日後補上）
+│   ├── downloader_demo.png    # 下載器執行畫面
+│   └── uploader_demo.png      # 上傳器執行畫面
 ├── requirements.txt
 ├── LICENSE
 └── README.md
