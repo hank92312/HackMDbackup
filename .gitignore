@@ -1,0 +1,17 @@
+# PyInstaller 打包產物
+build/
+dist/
+*.spec
+
+# Python 暫存檔
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# IDE / 系統檔
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
